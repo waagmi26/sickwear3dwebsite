@@ -3,7 +3,7 @@ import LandingPage from "@/components/landing-page"
 
 const title = "Event, Hackathon & Conference Merch"
 const description =
-  "Custom event merch for hackathons, conferences and crypto summits: T-shirts, totes, lanyards, ID cards, backdrops and gift hampers. 7–10 day rush options, shipping to 150+ countries, crypto or fiat payment."
+  "Custom event merch for hackathons, conferences and crypto summits: T-shirts, totes, lanyards, ID cards, backdrops and gift hampers. 7–10 day rush options, shipping to 150+ countries, global payments via wire transfer and card."
 
 export const metadata: Metadata = {
   title,
@@ -34,7 +34,7 @@ export default function EventMerchPage() {
         { label: "Large orders", value: "Allow 3–4 weeks for 500+ units." },
         { label: "Minimum order", value: "Typically 50 units for standard items. Varies for accessories and specialty items." },
         { label: "Shipping", value: "150+ countries, with tracking. Costs and timelines vary by destination and are quoted upfront." },
-        { label: "Payment", value: "USDC, USDT, ETH and other major tokens, wire transfer and card." },
+        { label: "Payment", value: "Global payment solutions via wire transfer and card. Connect with our team for details." },
       ]}
       blocks={[
         {

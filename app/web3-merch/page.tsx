@@ -3,7 +3,7 @@ import LandingPage from "@/components/landing-page"
 
 const title = "Custom Web3 & Crypto Merch"
 const description =
-  "Custom Web3 merch for protocols, DAOs, NFT communities and crypto brands. Apparel, accessories and NFC-enabled items made in India, shipped to 150+ countries. Pay in USDC, USDT, ETH or fiat."
+  "Custom Web3 merch for protocols, DAOs, NFT communities and crypto brands. Apparel, accessories and NFC-enabled items made in India, shipped to 150+ countries. Global payments via wire transfer and card."
 
 export const metadata: Metadata = {
   title,
@@ -27,12 +27,12 @@ export default function Web3MerchPage() {
       crumb="Web3 merch"
       h1="Custom Web3 and crypto merch"
       serviceType="Custom Web3 merchandise"
-      intro="Sickwear makes custom merchandise for Web3 protocols, DAOs, NFT communities and crypto companies. We handle design, in-house manufacturing in India and tracked shipping to 150+ countries, and accept payment in USDC, USDT, ETH and other major tokens as well as wire transfer and card."
+      intro="Sickwear makes custom merchandise for Web3 protocols, DAOs, NFT communities and crypto companies. We handle design, in-house manufacturing in India and tracked shipping to 150+ countries, with global payment solutions via wire transfer and card. Connect with our team for details."
       facts={[
         { label: "Minimum order", value: "Typically 50 units for standard items such as T-shirts and hoodies. Smaller premium or limited-edition runs on request." },
         { label: "Production time", value: "2–3 weeks from design approval, or 7–10 days expedited. Allow 3–4 weeks for 500+ units." },
         { label: "Shipping", value: "150+ countries, with tracking." },
-        { label: "Payment", value: "USDC, USDT, ETH and other major tokens, wire transfer and card." },
+        { label: "Payment", value: "Global payment solutions via wire transfer and card. Connect with our team for details." },
         { label: "Branding methods", value: "Screen print, embroidery, DTG and sublimation, plus custom labels, tags and packaging." },
         { label: "Samples", value: "Available on request. Sample costs are typically credited toward the final order." },
       ]}
@@ -71,7 +71,7 @@ export default function Web3MerchPage() {
         { text: "Hey guys, the merch is amazing!! Super high quality!", name: "Jonnie", org: "deBridge" },
       ]}
       faqs={[
-        { question: "Can we pay for merch in stablecoins?", answer: "Yes. Sickwear accepts USDC and USDT, along with ETH and other major tokens. Wire transfer and card are also accepted." },
+        { question: "How can we pay?", answer: "Sickwear offers global payment solutions via wire transfer and card. Connect with our team for details." },
         { question: "What is the minimum order for custom Web3 merch?", answer: "Typically 50 units for standard items such as T-shirts and hoodies. Minimums vary for accessories and specialty items, and smaller premium or limited-edition runs are possible." },
         { question: "Do you help with design?", answer: "Yes. The in-house design team can work from brand guidelines, logo files or a rough idea, and sends mockups for approval before production." },
       ]}

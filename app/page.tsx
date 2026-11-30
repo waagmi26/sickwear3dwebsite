@@ -34,9 +34,9 @@ const faqItems = [
       "Yes, we ship to 150+ countries worldwide. We've fulfilled orders for events in the US, Europe, Southeast Asia, and beyond. International shipping costs and timelines vary by destination — we'll provide a full quote upfront.",
   },
   {
-    question: "Can I pay with crypto?",
+    question: "What payment methods do you accept?",
     answer:
-      "Absolutely — we accept USDC, USDT, ETH, and other major tokens. We're one of the few merch partners fully set up for crypto-native payments. Traditional wire transfer and card payments are also accepted.",
+      "We offer global payment solutions via wire transfer and card. Connect with our team for details.",
   },
   {
     question: "Do you provide design help?",
@@ -505,7 +505,7 @@ export default function Home() {
                   <span className="block text-white">COLLECTION...</span>
                 </motion.h1>
                 <p className="mt-5 text-sm md:text-base text-white/80 max-w-md mx-auto lg:mx-0">
-                  Custom Web3, event and personalized merch. Made in India, shipped to 150+ countries, paid in crypto or fiat.
+                  Custom Web3, event and personalized merch. Made in India, shipped to 150+ countries, with global payments via wire transfer and card. Connect with our team for details.
                 </p>
 
                 <motion.div
@@ -656,7 +656,7 @@ export default function Home() {
               {
                 title: "Crypto Native",
                 description:
-                  "Designed by a team that lives in Web3 — DAO-branded apparel, NFT community drops, and crypto payment support built in, not bolted on.",
+                  "Designed by a team that lives in Web3 — DAO-branded apparel, NFT community drops and merch made for crypto-native communities.",
               },
               {
                 title: "Premium Material",
@@ -699,8 +699,8 @@ export default function Home() {
                 description: "Worldwide delivery to 150+ countries with tracking.",
               },
               {
-                title: "Pay in Crypto & Fiat",
-                description: "Flexible payment with crypto and traditional methods.",
+                title: "Global Payments",
+                description: "Global payment solutions via wire transfer and card. Connect with our team for details.",
               },
             ].map((feature, index) => (
               <motion.div
