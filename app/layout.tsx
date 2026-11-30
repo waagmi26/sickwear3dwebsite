@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: "%s | Sickwear",
   },
   description:
-    "Custom Web3, event & personalized merch trusted by 150+ clients including Coinbase, ETHGlobal & OKX. Made in India, shipped worldwide, crypto or fiat payment.",
+    "Custom Web3, event & personalized merch trusted by 150+ clients including Coinbase, ETHGlobal & OKX. Made in India, shipped worldwide, global payments via wire transfer and card.",
   keywords: [
     "web3 merch",
     "web3 merchandise",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     siteName: "Sickwear",
     title: "Sickwear – Web3, Event & Personalized Merch Partner",
     description:
-      "Custom Web3, event & personalized merch trusted by 150+ clients including Coinbase, ETHGlobal & OKX. Made in India, shipped worldwide, crypto or fiat payment.",
+      "Custom Web3, event & personalized merch trusted by 150+ clients including Coinbase, ETHGlobal & OKX. Made in India, shipped worldwide, global payments via wire transfer and card.",
     images: [
       {
         url: "/images/sickwear-og.jpg",
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     creator: "@sickwear_xyz",
     title: "Sickwear – Web3, Event & Personalized Merch Partner",
     description:
-      "Custom Web3, event & personalized merch trusted by 150+ clients including Coinbase, ETHGlobal & OKX. Made in India, shipped worldwide, crypto or fiat payment.",
+      "Custom Web3, event & personalized merch trusted by 150+ clients including Coinbase, ETHGlobal & OKX. Made in India, shipped worldwide, global payments via wire transfer and card.",
     images: ["/images/sickwear-og.jpg"],
   },
   robots: {
@@ -107,7 +107,7 @@ export default function RootLayout({
                   image: "https://www.sickwear.xyz/images/sickwear-og.jpg",
                   slogan: "Pioneer in Web3 Merch",
                   description:
-                    "Sickwear makes custom merchandise for Web3 projects, events, communities and brands. Made in India, shipped to 150+ countries, payable in crypto or fiat.",
+                    "Sickwear makes custom merchandise for Web3 projects, events, communities and brands. Made in India, shipped to 150+ countries, with global payments via wire transfer and card.",
                   email: "sickwear.xyz@gmail.com",
                   contactPoint: {
                     "@type": "ContactPoint",

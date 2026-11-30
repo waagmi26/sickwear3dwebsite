@@ -5,7 +5,7 @@ const facts = [
   ["Minimum order", "Typically 50 units for standard items; smaller premium runs on request"],
   ["Production time", "2–3 weeks from design approval; 7–10 days expedited"],
   ["Shipping", "150+ countries, with tracking"],
-  ["Payment", "USDC, USDT, ETH and other major tokens, wire transfer and card"],
+  ["Payment", "Global payment solutions via wire transfer and card. Connect with our team for details."],
   ["Branding methods", "Screen print, embroidery, DTG and sublimation, plus NFC-enabled merch"],
   ["Made in", "India, with in-house manufacturing"],
 ]
@@ -18,7 +18,7 @@ export default function AboutSickwear() {
         <p className="text-lg text-gray-300 leading-relaxed text-center mb-10">
           Sickwear is a custom merchandise company focused on Web3. We design, make and ship branded apparel,
           accessories and event merch for protocols, DAOs, hackathons, conferences and startups. Everything is made in
-          India and shipped worldwide, and you can pay in crypto or fiat.
+          India and shipped worldwide, with global payments via wire transfer and card. Connect with our team for details.
         </p>
         <dl className="divide-y divide-white/10 border border-white/10 rounded-lg">
           {facts.map(([label, value]) => (
